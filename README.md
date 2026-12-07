@@ -1,16 +1,15 @@
-## Hi there 👋
+### 电商运营，业余造工具
 
-<!--
-**molong816/molong816** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我不写代码，我在指挥代码。
 
-Here are some ideas to get you started:
+白天在阿里看店铺数据、写内容、追转化；晚上打开终端，让 AI agent 帮我把想法变成能跑的东西。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我的痛点是内容生产：一篇干货写得出来，一条视频做不出来。剪辑软件学不动，于是我换了个思路——用代码渲染视频。慢，但每一步我都懂，改得动，也不用求人。
+
+这个 GitHub 是我的工地，不是展厅。仓库会很糙，README 会改很多遍，但每个都是我真正在用的东西。
+
+**现在**
+
+`video-pipeline` — 文案 → 分镜 → 画面 → 成片。目标：一个没有视频技术的人，也能每周稳定出一条。
+
+**小红书** 63681104446
